@@ -74,6 +74,7 @@ let
 
   # その他
   others = with pkgs; [
+    google-chrome
     graphviz
     libssh2
     libzip

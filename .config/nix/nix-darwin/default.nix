@@ -104,7 +104,6 @@
       "arc"
       "figma"
       "firefox"
-      "google-chrome"
       "microsoft-edge"
       "raycast"
       "slack"
